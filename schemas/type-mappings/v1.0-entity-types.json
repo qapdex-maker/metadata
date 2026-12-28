@@ -24,7 +24,8 @@
         "description",
         "displayName",
         "isHidden",
-        "modifiedDateTime"
+        "modifiedDateTime",
+        "uniqueName"
       ]
     },
     "accessPackageAssignment": {
@@ -77,6 +78,7 @@
         "justification",
         "parameters",
         "requestType",
+        "resourceRoleRiskAnalysisResults",
         "schedule",
         "state",
         "status"
@@ -117,7 +119,9 @@
         "displayName",
         "isExternallyVisible",
         "modifiedDateTime",
-        "state"
+        "serviceManagementReference",
+        "state",
+        "uniqueName"
       ]
     },
     "accessPackageMultipleChoiceQuestion": {
@@ -454,6 +458,10 @@
       "properties": [
         "agentIdentityBlueprintId",
         "createdDateTime",
+        "lifecyclePolicyComplianceState",
+        "lifecyclePolicyComplianceStateLastModifiedDateTime",
+        "lifecyclePolicyComplianceStateReason",
+        "lifecyclePolicyNonComplianceDisablementDateTime",
         "managerApplications"
       ]
     },
@@ -469,12 +477,37 @@
         "sponsors"
       ],
       "properties": [
+        "lifecyclePolicyComplianceState",
+        "lifecyclePolicyComplianceStateLastModifiedDateTime",
+        "lifecyclePolicyComplianceStateReason",
+        "lifecyclePolicyNonComplianceDisablementDateTime",
         "managerApplications"
+      ]
+    },
+    "agentRegistration": {
+      "navigationProperties": [],
+      "properties": [
+        "a2aAuthorization",
+        "agentCard",
+        "agentIdentityBlueprintId",
+        "agentIdentityId",
+        "createdBy",
+        "description",
+        "displayName",
+        "lastPublishedBy",
+        "managedByAppId",
+        "originatingStore",
+        "ownerIds",
+        "sourceAgentId",
+        "sourceCreatedDateTime",
+        "sourceLastModifiedDateTime"
       ]
     },
     "agentUser": {
       "navigationProperties": [],
-      "properties": []
+      "properties": [
+        "managerApplications"
+      ]
     },
     "agreement": {
       "navigationProperties": [
@@ -824,6 +857,18 @@
         "workProfileRequirePassword"
       ]
     },
+    "anonymousCalendarSharingFreeBusyDetail": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "anonymousCalendarSharingFreeBusyReviewer": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "anonymousCalendarSharingFreeBusySimple": {
+      "navigationProperties": [],
+      "properties": []
+    },
     "anonymousGuestConversationMember": {
       "navigationProperties": [],
       "properties": [
@@ -1081,6 +1126,7 @@
       "properties": [
         "attendanceIntervals",
         "emailAddress",
+        "engagements",
         "externalRegistrationInformation",
         "identity",
         "registrationId",
@@ -1144,6 +1190,7 @@
         "passwordMethods",
         "phoneMethods",
         "platformCredentialMethods",
+        "resourceAccountKeyAuthenticationMethods",
         "softwareOathMethods",
         "temporaryAccessPassMethods",
         "windowsHelloForBusinessMethods"
@@ -1197,7 +1244,8 @@
     "authenticationMethod": {
       "navigationProperties": [],
       "properties": [
-        "createdDateTime"
+        "createdDateTime",
+        "lastUsedDateTime"
       ]
     },
     "authenticationMethodConfiguration": {
@@ -1367,6 +1415,10 @@
         "apiConnectorConfiguration"
       ]
     },
+    "backupReport": {
+      "navigationProperties": [],
+      "properties": []
+    },
     "backupRestoreRoot": {
       "navigationProperties": [
         "browseSessions",
@@ -1384,6 +1436,7 @@
         "oneDriveForBusinessRestoreSessions",
         "protectionPolicies",
         "protectionUnits",
+        "reports",
         "restorePoints",
         "restoreSessions",
         "serviceApps",
@@ -1737,6 +1790,7 @@
         "hexColor",
         "isDefaultCalendar",
         "isRemovable",
+        "isSharedWithMe",
         "isTallyingResponses",
         "name",
         "owner"
@@ -1810,6 +1864,7 @@
         "createdDateTime",
         "endDateTime",
         "meetingNotes",
+        "recapUrl",
         "viewpoint"
       ]
     },
@@ -1917,7 +1972,8 @@
         "members",
         "messages",
         "sharedWithTeams",
-        "tabs"
+        "tabs",
+        "tags"
       ],
       "properties": [
         "createdDateTime",
@@ -2632,6 +2688,7 @@
         "manifestId",
         "manifestVersion",
         "ownerId",
+        "owners",
         "platform",
         "publisher",
         "requestStatus",
@@ -2654,6 +2711,7 @@
         "exceptionRate",
         "lastUsedDateTime",
         "longDescription",
+        "requestMetadata",
         "sensitivity",
         "sharedWithUsersAndGroups",
         "totalRunTimeInHours",
@@ -2667,6 +2725,7 @@
     "copilotRoot": {
       "navigationProperties": [
         "admin",
+        "agentRegistrations",
         "interactionHistory",
         "reports",
         "users"
@@ -2771,6 +2830,35 @@
     "crossTenantMigration": {
       "navigationProperties": [],
       "properties": []
+    },
+    "crossTenantMigrationJob": {
+      "navigationProperties": [
+        "users"
+      ],
+      "properties": [
+        "completeAfterDateTime",
+        "createdBy",
+        "createdDateTime",
+        "displayName",
+        "exchangeSettings",
+        "jobType",
+        "lastUpdatedDateTime",
+        "message",
+        "resources",
+        "resourceType",
+        "sourceTenantId",
+        "status",
+        "targetTenantId",
+        "workloads"
+      ]
+    },
+    "crossTenantMigrationTask": {
+      "navigationProperties": [],
+      "properties": [
+        "currentStatus",
+        "lastUpdatedDateTime",
+        "taskType"
+      ]
     },
     "crossTenantOpenProfileCard": {
       "navigationProperties": [],
@@ -2983,6 +3071,7 @@
     },
     "deletedItemContainer": {
       "navigationProperties": [
+        "lifecyclePolicies",
         "workflows"
       ],
       "properties": []
@@ -3637,11 +3726,38 @@
         "roleTemplateId"
       ]
     },
+    "directoryRoleManagementDeletedItemContainer": {
+      "navigationProperties": [
+        "roleDefinitions"
+      ],
+      "properties": []
+    },
     "directoryRoleTemplate": {
       "navigationProperties": [],
       "properties": [
         "description",
         "displayName"
+      ]
+    },
+    "distributionList": {
+      "navigationProperties": [
+        "members",
+        "singleValueExtendedProperties"
+      ],
+      "properties": [
+        "displayName",
+        "notes",
+        "personId"
+      ]
+    },
+    "distributionListMember": {
+      "navigationProperties": [
+        "contact"
+      ],
+      "properties": [
+        "displayName",
+        "memberId",
+        "type"
       ]
     },
     "documentSetVersion": {
@@ -4826,6 +4942,8 @@
       "properties": [
         "browseSessionId",
         "completionDateTime",
+        "destinationType",
+        "error",
         "restoredItemKey",
         "restoredItemPath",
         "restoredItemWebUrl",
@@ -4867,6 +4985,7 @@
         "rejectedSenders",
         "settings",
         "sites",
+        "sponsorOf",
         "team",
         "threads",
         "transitiveMemberOf",
@@ -4895,6 +5014,7 @@
         "isSubscribedByMail",
         "licenseProcessingState",
         "mail",
+        "mailboxId",
         "mailEnabled",
         "mailNickname",
         "membershipRule",
@@ -5870,6 +5990,7 @@
       "properties": [
         "childFolderCount",
         "displayName",
+        "isHidden",
         "parentFolderId",
         "totalItemCount",
         "type",
@@ -5928,6 +6049,7 @@
         "messageRules",
         "messages",
         "multiValueExtendedProperties",
+        "operations",
         "singleValueExtendedProperties"
       ],
       "properties": [
@@ -5937,6 +6059,13 @@
         "parentFolderId",
         "totalItemCount",
         "unreadItemCount"
+      ]
+    },
+    "mailFolderOperation": {
+      "navigationProperties": [],
+      "properties": [
+        "resourceLocation",
+        "status"
       ]
     },
     "mailSearchFolder": {
@@ -6417,6 +6546,12 @@
         "usedLicenseCount"
       ]
     },
+    "migrationsRoot": {
+      "navigationProperties": [
+        "crossTenantMigrationJobs"
+      ],
+      "properties": []
+    },
     "mobileApp": {
       "navigationProperties": [
         "assignments",
@@ -6456,7 +6591,8 @@
     "mobileAppContent": {
       "navigationProperties": [
         "containedApps",
-        "files"
+        "files",
+        "scripts"
       ],
       "properties": []
     },
@@ -6473,6 +6609,14 @@
         "size",
         "sizeEncrypted",
         "uploadState"
+      ]
+    },
+    "mobileAppContentScript": {
+      "navigationProperties": [],
+      "properties": [
+        "content",
+        "displayName",
+        "state"
       ]
     },
     "mobileAppRelationship": {
@@ -7331,18 +7475,29 @@
     },
     "place": {
       "navigationProperties": [
-        "checkIns"
+        "checkIns",
+        "children"
       ],
       "properties": [
         "address",
+        "customProperties",
         "displayName",
         "geoCoordinates",
         "isWheelChairAccessible",
         "label",
+        "lastUpdatedTime",
         "parentId",
         "phone",
         "placeId",
         "tags"
+      ]
+    },
+    "placeOperation": {
+      "navigationProperties": [],
+      "properties": [
+        "details",
+        "progress",
+        "status"
       ]
     },
     "planner": {
@@ -7552,6 +7707,7 @@
         "connectors",
         "operations",
         "printers",
+        "pullPrintPrinters",
         "services",
         "shares",
         "taskDefinitions"
@@ -7584,6 +7740,7 @@
     "printer": {
       "navigationProperties": [
         "connectors",
+        "pullPrintPrinters",
         "shares",
         "taskTriggers"
       ],
@@ -7591,6 +7748,7 @@
         "hasPhysicalDevice",
         "isShared",
         "lastSeenDateTime",
+        "printerProvidedReleaseSupport",
         "registeredDateTime"
       ]
     },
@@ -7621,11 +7779,13 @@
       "navigationProperties": [
         "allowedGroups",
         "allowedUsers",
-        "printer"
+        "printer",
+        "pullPrintPrinter"
       ],
       "properties": [
         "allowAllUsers",
         "createdDateTime",
+        "holdJobsForSecureRelease",
         "viewPoint"
       ]
     },
@@ -7643,6 +7803,7 @@
         "isFetchable",
         "redirectedFrom",
         "redirectedTo",
+        "releasedDateTime",
         "status"
       ]
     },
@@ -7824,6 +7985,7 @@
     },
     "privilegedAccessRoot": {
       "navigationProperties": [
+        "customExtensions",
         "group"
       ],
       "properties": []
@@ -7923,12 +8085,14 @@
     "protectionUnitBase": {
       "navigationProperties": [],
       "properties": [
+        "backupRetentionPeriodInDays",
         "createdBy",
         "createdDateTime",
         "error",
         "lastModifiedBy",
         "lastModifiedDateTime",
         "offboardRequestedDateTime",
+        "pendingRetentionPeriodChange",
         "policyId",
         "protectionSources",
         "status"
@@ -7973,6 +8137,22 @@
       ],
       "properties": []
     },
+    "pullPrintPrinter": {
+      "navigationProperties": [
+        "printers",
+        "shares"
+      ],
+      "properties": [
+        "includeAllPrinters",
+        "registeredDateTime"
+      ]
+    },
+    "pullPrintPrinterCreateOperation": {
+      "navigationProperties": [
+        "pullPrintPrinter"
+      ],
+      "properties": []
+    },
     "qrCode": {
       "navigationProperties": [],
       "properties": [
@@ -8011,6 +8191,7 @@
     },
     "rbacApplication": {
       "navigationProperties": [
+        "deletedItems",
         "resourceNamespaces",
         "roleAssignments",
         "roleAssignmentScheduleInstances",
@@ -8207,6 +8388,14 @@
         "isPartnerConsentPending"
       ]
     },
+    "resourceAccountKeyAuthenticationMethod": {
+      "navigationProperties": [
+        "device"
+      ],
+      "properties": [
+        "displayName"
+      ]
+    },
     "resourceOperation": {
       "navigationProperties": [],
       "properties": [
@@ -8273,6 +8462,7 @@
         "error",
         "lastModifiedBy",
         "lastModifiedDateTime",
+        "policyId",
         "restoreJobType",
         "restoreSessionArtifactCount",
         "status"
@@ -8393,6 +8583,15 @@
       ],
       "properties": []
     },
+    "roleManagementCustomCalloutExtension": {
+      "navigationProperties": [],
+      "properties": [
+        "customAttributes",
+        "isEnabled",
+        "resourceType",
+        "type"
+      ]
+    },
     "room": {
       "navigationProperties": [],
       "properties": [
@@ -8404,6 +8603,7 @@
         "emailAddress",
         "floorLabel",
         "floorNumber",
+        "mode",
         "nickname",
         "teamsEnabledState",
         "videoDeviceName"
@@ -8581,10 +8781,12 @@
         "auditLog",
         "cases",
         "collaboration",
+        "dataDiscovery",
         "dataSecurityAndGovernance",
         "identities",
         "incidents",
         "labels",
+        "rules",
         "secureScoreControlProfiles",
         "secureScores",
         "subjectRightsRequests",
@@ -8611,6 +8813,7 @@
       ],
       "properties": [
         "actionSource",
+        "applicationMode",
         "autoTooltip",
         "description",
         "displayName",
@@ -8697,6 +8900,7 @@
         "endpoints",
         "federatedIdentityCredentials",
         "homeRealmDiscoveryPolicies",
+        "lifecycle",
         "memberOf",
         "oauth2PermissionGrants",
         "ownedObjects",
@@ -9130,6 +9334,12 @@
         "status"
       ]
     },
+    "singleValueExtendedProperty": {
+      "navigationProperties": [],
+      "properties": [
+        "value"
+      ]
+    },
     "singleValueLegacyExtendedProperty": {
       "navigationProperties": [],
       "properties": [
@@ -9230,7 +9440,9 @@
       "navigationProperties": [
         "includeTargets"
       ],
-      "properties": []
+      "properties": [
+        "telecomProviderSettings"
+      ]
     },
     "smsAuthenticationMethodTarget": {
       "navigationProperties": [],
@@ -9283,6 +9495,7 @@
         "backupRestore",
         "bookingBusinesses",
         "bookingCurrencies",
+        "migrations",
         "virtualEvents"
       ],
       "properties": []
@@ -9653,6 +9866,12 @@
       "navigationProperties": [],
       "properties": []
     },
+    "teamworkChannelTag": {
+      "navigationProperties": [],
+      "properties": [
+        "channelId"
+      ]
+    },
     "teamworkHostedContent": {
       "navigationProperties": [],
       "properties": [
@@ -9888,7 +10107,8 @@
         "attachmentSessions",
         "checklistItems",
         "extensions",
-        "linkedResources"
+        "linkedResources",
+        "singleValueExtendedProperties"
       ],
       "properties": [
         "body",
@@ -9911,6 +10131,7 @@
     "todoTaskList": {
       "navigationProperties": [
         "extensions",
+        "singleValueExtendedProperties",
         "tasks"
       ],
       "properties": [
@@ -10058,10 +10279,12 @@
         "inheritsPermissionsFrom"
       ],
       "properties": [
+        "deletedDateTime",
         "description",
         "displayName",
         "isBuiltIn",
         "isEnabled",
+        "isPrivileged",
         "resourceScopes",
         "rolePermissions",
         "templateId",
@@ -10141,6 +10364,15 @@
       "navigationProperties": [],
       "properties": [
         "claimValue",
+        "isEnabled"
+      ]
+    },
+    "unifiedRoleManagementPolicyCustomExtensionRule": {
+      "navigationProperties": [],
+      "properties": [
+        "customAttributes",
+        "customExtensionId",
+        "displayName",
         "isEnabled"
       ]
     },
@@ -10236,6 +10468,10 @@
       "navigationProperties": [],
       "properties": []
     },
+    "updateAllMessagesReadStateOperation": {
+      "navigationProperties": [],
+      "properties": []
+    },
     "updateRecordingStatusOperation": {
       "navigationProperties": [],
       "properties": []
@@ -10284,6 +10520,7 @@
         "dataSecurityAndGovernance",
         "deviceManagementTroubleshootingEvents",
         "directReports",
+        "distributionLists",
         "drive",
         "drives",
         "employeeExperience",
@@ -10294,6 +10531,7 @@
         "insights",
         "joinedTeams",
         "licenseDetails",
+        "lifecycle",
         "mailFolders",
         "managedAppRegistrations",
         "managedDevices",
@@ -11043,7 +11281,8 @@
         "includeTargets"
       ],
       "properties": [
-        "isOfficePhoneAllowed"
+        "isOfficePhoneAllowed",
+        "telecomProviderSettings"
       ]
     },
     "vppToken": {
@@ -11100,6 +11339,8 @@
     "win32LobApp": {
       "navigationProperties": [],
       "properties": [
+        "activeInstallScript",
+        "activeUninstallScript",
         "allowedArchitectures",
         "applicableArchitectures",
         "installCommandLine",
@@ -11115,6 +11356,21 @@
         "setupFilePath",
         "uninstallCommandLine"
       ]
+    },
+    "win32LobAppInstallPowerShellScript": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "win32LobAppScript": {
+      "navigationProperties": [],
+      "properties": [
+        "enforceSignatureCheck",
+        "runAs32Bit"
+      ]
+    },
+    "win32LobAppUninstallPowerShellScript": {
+      "navigationProperties": [],
+      "properties": []
     },
     "windows10CompliancePolicy": {
       "navigationProperties": [],
@@ -12575,6 +12831,33 @@
     }
   },
   "microsoft.graph.identityGovernance": {
+    "accessPackageAssignmentRequiredRule": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "agentIdentityLifecycle": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "agentIdentityLifecyclePolicy": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "attestationComplianceIssue": {
+      "navigationProperties": [],
+      "properties": [
+        "attestationBlockReasons"
+      ]
+    },
+    "complianceIssue": {
+      "navigationProperties": [],
+      "properties": [
+        "description",
+        "governingPolicyReferenceId",
+        "issueCode",
+        "ruleType"
+      ]
+    },
     "customTaskExtension": {
       "navigationProperties": [
         "createdBy",
@@ -12587,9 +12870,34 @@
         "replyMode"
       ]
     },
+    "guestLifecyclePolicy": {
+      "navigationProperties": [],
+      "properties": []
+    },
+    "identityLifecycle": {
+      "navigationProperties": [
+        "complianceIssues",
+        "effectiveGoverningPolicy"
+      ],
+      "properties": [
+        "lastAttestationDateTime"
+      ]
+    },
+    "inactivityRule": {
+      "navigationProperties": [],
+      "properties": [
+        "lastActivityThresholdInDays"
+      ]
+    },
     "insights": {
       "navigationProperties": [],
       "properties": []
+    },
+    "invitationRedemptionRule": {
+      "navigationProperties": [],
+      "properties": [
+        "invitationRedemptionThresholdInDays"
+      ]
     },
     "lifecycleManagementSettings": {
       "navigationProperties": [],
@@ -12599,17 +12907,81 @@
         "workflowScheduleIntervalInHours"
       ]
     },
+    "lifecyclePolicy": {
+      "navigationProperties": [
+        "createdBy",
+        "lastModifiedBy",
+        "report",
+        "rules",
+        "versions"
+      ],
+      "properties": [
+        "createdDateTime",
+        "description",
+        "displayName",
+        "enforcementAction",
+        "gracePeriodInDays",
+        "isEnabled",
+        "lastModifiedDateTime",
+        "notificationSchedule",
+        "policySource",
+        "scope",
+        "versionNumber"
+      ]
+    },
+    "lifecyclePolicyPriorityConfiguration": {
+      "navigationProperties": [],
+      "properties": [
+        "orderedPolicyIds",
+        "subjectType"
+      ]
+    },
+    "lifecyclePolicyReport": {
+      "navigationProperties": [
+        "subjects"
+      ],
+      "properties": [
+        "policyVersion",
+        "scopeProcessing",
+        "subjectsInScopeCount"
+      ]
+    },
+    "lifecyclePolicyRule": {
+      "navigationProperties": [],
+      "properties": [
+        "gracePeriodInDays",
+        "isEnabled"
+      ]
+    },
+    "lifecyclePolicySubjectReport": {
+      "navigationProperties": [],
+      "properties": [
+        "compliance",
+        "effectivePolicy",
+        "enforcement",
+        "relationship",
+        "subject"
+      ]
+    },
     "lifecycleWorkflowsContainer": {
       "navigationProperties": [
         "customTaskExtensions",
         "deletedItems",
         "insights",
+        "lifecyclePolicies",
+        "lifecyclePolicyPriorityConfigurations",
         "settings",
         "taskDefinitions",
         "workflows",
         "workflowTemplates"
       ],
       "properties": []
+    },
+    "periodicAttestationRule": {
+      "navigationProperties": [],
+      "properties": [
+        "attestationIntervalInDays"
+      ]
     },
     "run": {
       "navigationProperties": [
@@ -12632,6 +13004,12 @@
         "totalUnprocessedTasksCount",
         "totalUsersCount",
         "workflowExecutionType"
+      ]
+    },
+    "sponsorPresenceRule": {
+      "navigationProperties": [],
+      "properties": [
+        "minimumSponsorCount"
       ]
     },
     "subjectProcessingResult": {
@@ -12712,6 +13090,12 @@
         "unprocessedUsersCount"
       ]
     },
+    "userIdentityLifecycle": {
+      "navigationProperties": [],
+      "properties": [
+        "complianceState"
+      ]
+    },
     "userProcessingResult": {
       "navigationProperties": [
         "reprocessedRuns",
@@ -12788,11 +13172,21 @@
     }
   },
   "microsoft.graph.partners.billing": {
+    "azureAggregatedUsage": {
+      "navigationProperties": [
+        "billed"
+      ],
+      "properties": []
+    },
     "azureUsage": {
       "navigationProperties": [
         "billed",
         "unbilled"
       ],
+      "properties": []
+    },
+    "billedAggregatedUsage": {
+      "navigationProperties": [],
       "properties": []
     },
     "billedReconciliation": {
@@ -12805,6 +13199,7 @@
     },
     "billing": {
       "navigationProperties": [
+        "aggregatedUsage",
         "manifests",
         "operations",
         "reconciliation",
@@ -13034,13 +13429,16 @@
       ],
       "properties": [
         "administrativeUnitIdFilters",
+        "approximateReturnedRecordCount",
         "displayName",
         "filterEndDateTime",
         "filterStartDateTime",
         "ipAddressFilters",
+        "isRecordCountLimitExceeded",
         "keywordFilter",
         "objectIdFilters",
         "operationFilters",
+        "recordCountLimit",
         "recordTypeFilters",
         "serviceFilters",
         "status",
@@ -13116,9 +13514,39 @@
         "citationUrl"
       ]
     },
+    "cloudAppDiscoveryReport": {
+      "navigationProperties": [],
+      "properties": [
+        "anonymizeMachineData",
+        "anonymizeUserData",
+        "createdDateTime",
+        "description",
+        "displayName",
+        "isSnapshotReport",
+        "lastDataReceivedDateTime",
+        "lastModifiedDateTime",
+        "logDataProvider",
+        "logFileCount",
+        "receiverProtocol",
+        "supportedEntityTypes",
+        "supportedTrafficTypes"
+      ]
+    },
     "collaborationRoot": {
       "navigationProperties": [
         "analyzedEmails"
+      ],
+      "properties": []
+    },
+    "dataDiscoveryReport": {
+      "navigationProperties": [
+        "uploadedStreams"
+      ],
+      "properties": []
+    },
+    "dataDiscoveryRoot": {
+      "navigationProperties": [
+        "cloudAppDiscovery"
       ],
       "properties": []
     },
@@ -13154,6 +13582,149 @@
     "departmentTemplate": {
       "navigationProperties": [],
       "properties": []
+    },
+    "detectionRule": {
+      "navigationProperties": [],
+      "properties": [
+        "createdBy",
+        "createdDateTime",
+        "description",
+        "detectionAction",
+        "displayName",
+        "lastModifiedBy",
+        "lastModifiedDateTime",
+        "queryCondition",
+        "schedule",
+        "status"
+      ]
+    },
+    "discoveredCloudAppDetail": {
+      "navigationProperties": [
+        "appInfo",
+        "ipAddresses",
+        "users"
+      ],
+      "properties": [
+        "category",
+        "description",
+        "displayName",
+        "domains",
+        "downloadNetworkTrafficInBytes",
+        "firstSeenDateTime",
+        "ipAddressCount",
+        "lastSeenDateTime",
+        "riskScore",
+        "tags",
+        "transactionCount",
+        "uploadNetworkTrafficInBytes",
+        "userCount"
+      ]
+    },
+    "discoveredCloudAppDevice": {
+      "navigationProperties": [],
+      "properties": [
+        "name"
+      ]
+    },
+    "discoveredCloudAppInfo": {
+      "navigationProperties": [],
+      "properties": [
+        "csaStarLevel",
+        "dataAtRestEncryptionMethod",
+        "dataCenter",
+        "dataRetentionPolicy",
+        "dataTypes",
+        "domainRegistrationDateTime",
+        "encryptionProtocol",
+        "fedRampLevel",
+        "founded",
+        "gdprReadinessStatement",
+        "headquarters",
+        "holding",
+        "hostingCompany",
+        "isAdminAuditTrail",
+        "isCobitCompliant",
+        "isCoppaCompliant",
+        "isDataAuditTrail",
+        "isDataClassification",
+        "isDataOwnership",
+        "isDisasterRecoveryPlan",
+        "isDmca",
+        "isFerpaCompliant",
+        "isFfiecCompliant",
+        "isFileSharing",
+        "isFinraCompliant",
+        "isFismaCompliant",
+        "isGaapCompliant",
+        "isGdprDataProtectionImpactAssessment",
+        "isGdprDataProtectionOfficer",
+        "isGdprDataProtectionSecureCrossBorderDataTransfer",
+        "isGdprImpactAssessment",
+        "isGdprLawfulBasisForProcessing",
+        "isGdprReportDataBreaches",
+        "isGdprRightsRelatedToAutomatedDecisionMaking",
+        "isGdprRightToAccess",
+        "isGdprRightToBeInformed",
+        "isGdprRightToDataPortablility",
+        "isGdprRightToErasure",
+        "isGdprRightToObject",
+        "isGdprRightToRectification",
+        "isGdprRightToRestrictionOfProcessing",
+        "isGdprSecureCrossBorderDataControl",
+        "isGlbaCompliant",
+        "isHipaaCompliant",
+        "isHitrustCsfCompliant",
+        "isHttpSecurityHeadersContentSecurityPolicy",
+        "isHttpSecurityHeadersStrictTransportSecurity",
+        "isHttpSecurityHeadersXContentTypeOptions",
+        "isHttpSecurityHeadersXFrameOptions",
+        "isHttpSecurityHeadersXXssProtection",
+        "isIpAddressRestriction",
+        "isIsae3402Compliant",
+        "isIso27001Compliant",
+        "isIso27017Compliant",
+        "isIso27018Compliant",
+        "isItarCompliant",
+        "isMultiFactorAuthentication",
+        "isPasswordPolicy",
+        "isPasswordPolicyChangePasswordPeriod",
+        "isPasswordPolicyCharacterCombination",
+        "isPasswordPolicyPasswordHistoryAndReuse",
+        "isPasswordPolicyPasswordLengthLimit",
+        "isPasswordPolicyPersonalInformationUse",
+        "isPenetrationTesting",
+        "isPrivacyShieldCompliant",
+        "isRememberPassword",
+        "isRequiresUserAuthentication",
+        "isSoc1Compliant",
+        "isSoc2Compliant",
+        "isSoc3Compliant",
+        "isSoxCompliant",
+        "isSp80053Compliant",
+        "isSsae16Compliant",
+        "isSupportsSaml",
+        "isTrustedCertificate",
+        "isUserAuditTrail",
+        "isUserCanUploadData",
+        "isUserRolesSupport",
+        "isValidCertificateName",
+        "latestBreachDateTime",
+        "logonUrls",
+        "pciDssVersion",
+        "vendor"
+      ]
+    },
+    "discoveredCloudAppIPAddress": {
+      "navigationProperties": [],
+      "properties": [
+        "ipAddress"
+      ]
+    },
+    "discoveredCloudAppUser": {
+      "navigationProperties": [],
+      "properties": [
+        "userIdentifier"
+      ]
     },
     "dispositionReviewStage": {
       "navigationProperties": [],
@@ -13329,6 +13900,14 @@
     "ediscoveryTagOperation": {
       "navigationProperties": [],
       "properties": []
+    },
+    "endpointDiscoveredCloudAppDetail": {
+      "navigationProperties": [
+        "devices"
+      ],
+      "properties": [
+        "deviceCount"
+      ]
     },
     "filePlanDescriptor": {
       "navigationProperties": [
@@ -13654,6 +14233,12 @@
         "retentionDuration",
         "retentionTrigger"
       ]
+    },
+    "rulesRoot": {
+      "navigationProperties": [
+        "detectionRules"
+      ],
+      "properties": []
     },
     "search": {
       "navigationProperties": [],
